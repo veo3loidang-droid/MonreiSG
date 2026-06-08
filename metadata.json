@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Monrei Saigon",
+  "description": "Trang thông tin \u0026 tư vấn căn hộ cao cấp Monrei Saigon - Tư vấn bởi Đặng Thành Lợi. Hotline: 0909687396.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
